@@ -1,0 +1,391 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Стили для карточки */
+.card {
+  width: 225px;
+  min-height: 350px;
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  position: relative;
+  transition: 0.2s;
+  padding: 15px;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card__top {
+  position: relative;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.card__top img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Бейдж скидки -10% */
+.card__label {
+  position: absolute;
+  left: 0;
+  bottom: 10px;
+  background-color: #f36223;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.card__bottom {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Блок цен */
+.card__prices {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.card__price {
+  width: 50%;
+}
+
+.card__price::after {
+  content: "\20BD";
+  margin-left: 4px;
+}
+
+.card__price--discount {
+  font-weight: 700;
+  font-size: 19px;
+  color: #414141;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card__price--discount::before {
+  content: "Со скидкой";
+  order: 2;
+  width: 100%;
+  font-weight: 400;
+  font-size: 13px;
+  color: #bfbfbf;
+  margin-top: 2px;
+}
+
+.card__price--common {
+  font-weight: 400;
+  font-size: 16px;
+  color: #414141;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Название товара */
+.card__title {
+  font-size: 16px;
+  line-height: 1.25;
+  color: #414141;
+  text-decoration: none;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.card__title:hover {
+  color: #f36223;
+}
+
+.card__btn {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: green;
+  background-color: transparent;
+  border: solid 1px green;
+    padding: 10px;
+  cursor: pointer;
+  transition: color 0.2s;
+  display: flex;
+  justify-content: center;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.card__btn:hover {
+  color: #ffffff;
+  background-color: green;
+  transition: 0.3s;
+}
+.container {
+  width: 100%;
+  max-width: 1000px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.container__cards {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(auto-fill, 225px);
+  gap: 30px;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #414141;
+  background-color: #fafafa;
+  margin: 0;
+}
+
+/* Общий контейнер */
+.container {
+  width: 100%;
+  max-width: 1000px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+/* ================= ХЕДЕР ================= */
+.header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 16px 0;
+  margin-bottom: 30px;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.header__logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #414141;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.header__logo span {
+  color: #f36223;
+}
+
+.header__menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 28px;
+}
+
+.header__link {
+  font-size: 16px;
+  color: #414141;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.header__link:hover {
+  color: #f36223;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header__phone {
+  font-size: 16px;
+  font-weight: 600;
+  color: #414141;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header__phone:hover {
+  color: #f36223;
+}
+
+.header__btn {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #f36223;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 18px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.header__btn:hover {
+  background-color: #d94f12;
+}
+
+/* ================= СЕТКА КАРТОЧЕК ================= */
+.cards {
+  padding-bottom: 50px;
+}
+
+.container__cards {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(auto-fill, 225px);
+  gap: 20px;
+  justify-content: space-between;
+}
+
+/* ================= КАРТОЧКА ================= */
+.card {
+  width: 225px;
+  min-height: 350px;
+  box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  position: relative;
+  transition: 0.2s;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: 1px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card__top {
+  position: relative;
+  text-align: center;
+}
+
+.card__img {
+  display: block;
+}
+
+.card__img img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.card__label {
+  position: absolute;
+  left: 0;
+  bottom: 10px;
+  background-color: #f36223;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 0 4px 4px 0;
+}
+
+.card__bottom {
+  padding: 12px 15px 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Цены */
+.card__prices {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.card__price {
+  width: 50%;
+}
+
+.card__price::after {
+  content: "\20BD";
+  margin-left: 4px;
+}
+
+.card__price--discount {
+  font-weight: 700;
+  font-size: 19px;
+  color: #414141;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card__price--discount::before {
+  content: "Со скидкой";
+  order: 2;
+  width: 100%;
+  font-weight: 400;
+  font-size: 13px;
+  color: #bfbfbf;
+  margin-top: 2px;
+}
+
+.card__price--common {
+  font-weight: 400;
+  font-size: 16px;
+  color: #414141;
+  display: flex;
+  justify-content: flex-end;
+  text-decoration: line-through;
+}
+
+/* Заголовок */
+.card__title {
+  font-size: 15px;
+  line-height: 1.25;
+  color: #414141;
+  text-decoration: none;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.card__title:hover {
+  color: #f36223;
+}
+
+/* Кнопка */
+.card__btn {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #414141;
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.card__btn:hover {
+  color: #f36223;
+}
